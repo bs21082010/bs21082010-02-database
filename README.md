@@ -6,17 +6,17 @@ A tiny SQL-like relational database with insert/select/update/delete, filtering,
 - **Author:** bs21082010
 - **Project ID:** 02-database
 - **Category:** University-grade mini systems project
-- **Language:** Python 3
+- **Language:** C# / .NET 10
 
 ## GitHub repository
 https://github.com/bs21082010/bs21082010-02-database
 
 ## Repository structure
-- Source code: `db.py`
+- Source code: `Program.cs`, `Project.csproj`
 - `run.sh` / `test.sh` — executable entrypoints
-- `Makefile` — `make run`, `make test`
+- `Makefile` — `make build`, `make run`, `make test`, `make clean`
 - `docs/REPORT.md` — design report (problem, design, testing)
-- `tests/` — automated smoke test
+- `tests/test_smoke.sh` — automated smoke test
 
 ## How to run
 ```sh
@@ -31,7 +31,7 @@ make test
 ```
 
 ## Requirements
-- Python 3.10+
+- .NET 10 SDK
 
 ## Notes
 - Educational implementation focused on clarity and core concepts.

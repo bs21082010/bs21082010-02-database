@@ -12,12 +12,12 @@ Design and implement a minimal but working **database engine** to demonstrate co
 A tiny SQL-like relational database with insert/select/update/delete, filtering, ordering, indexing, join, and JSON persistence.
 
 ### Key components
-- Main implementation: `db.py`
-- Test harness: `tests/test_smoke.py` (subprocess-based, black-box)
+- Main implementation: `Program.cs` (`Project.csproj`)
+- Test harness: `tests/test_smoke.sh` (subprocess-based, black-box)
 - Executable entrypoints: `run.sh`, `test.sh`, `Makefile`
 
 ## 4. Implementation details
-- Language/runtime: Python 3 (standard library)
+- Language/runtime: C# / .NET 10 (BCL only)
 - Approach: small, readable, dependency-light implementation suitable for coursework demonstration.
 - Deterministic demo output included for verification.
 
