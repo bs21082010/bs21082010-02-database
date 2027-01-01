@@ -8,6 +8,9 @@ A tiny SQL-like relational database with insert/select/update/delete, filtering,
 - **Category:** University-grade mini systems project
 - **Language:** Python 3
 
+## GitHub repository
+https://github.com/bs21082010/bs21082010-02-database
+
 ## Repository structure
 - Source code: `db.py`
 - `run.sh` / `test.sh` — executable entrypoints
